@@ -1,0 +1,39 @@
+# --- Local config / secrets (strict CI) ---
+local.properties
+key.properties
+keystore.properties
+secrets.properties
+.env
+.env.*
+*.jks
+*.keystore
+*.pem
+*.p12
+*.pfx
+*.cer
+*.crt
+
+# --- IDE / OS ---
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# --- Build / tooling outputs ---
+.gradle/
+.kotlin/
+build/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# --- Android artifacts ---
+*.apk
+*.aab
+*.ap_
+*.dex
+/app/release/
+
+# --- Logs ---
+*.log
